@@ -548,9 +548,14 @@
   /* ============================================================
    *  Shared data + lookup maps
    * ============================================================ */
-  const VOID_IDS = new Set(['berolina','inv-sergeant','inv-arrow-pawn','inv-kirin-plus','inv-kirin-plus-plus']);
+  // Void pieces: the inverse of a Family piece that is in no Family and no fusion (the 5 inv-/berolina).
+  const FAMILY_IDS = new Set(MERGE_FAMILIES.flatMap(f => f.ids));
+  const FUSION_IDS = new Set([...FUSIONS.additive, ...FUSIONS.synergistic].flatMap(f => [f.lhs, f.rhs, f.out]));
+  const VOID_IDS = new Set(INVERSION_PAIRS.filter(p => FAMILY_IDS.has(p.lhs) && !FAMILY_IDS.has(p.rhs)
+    && !FUSION_IDS.has(p.rhs)).map(p => p.rhs));
   // Output-only pieces (never a fusion input) are dropped from the matrix axes.
   // Lich + Djinn are now inputs (Lich + Djinn = Valkyrie), so they stay.
+  // hand-picked: fusion outputs with no matrix row/column; review when fusions.js changes
   const RESULT_ONLY_IDS = new Set(['godzilla','amazonrider']);
   const ALL_PIECES = PIECES_CODEX.filter(p => !VOID_IDS.has(p.id));      // 33 non-Void for Matrix tab
   const ALL_PIECES_INCL_VOID = PIECES_CODEX;                              // 38 for Pieces + Graph tabs
@@ -945,6 +950,7 @@
     // on an outer ring aligned with its base piece's radial direction.
     // (VOID_IDS = the 5 actual Void pieces. Other inversion pairs are between
     // two regular pieces — both of those stay on the main ring.)
+    // a layout order (the ring), not data: the Family titles of data/families.js, arranged
     const CHAIN_ORDER = ['Pawn', 'Ferz', 'Wazir', 'Knight', 'Rook', 'Bishop', 'Alibaba', 'Kirin'];
     const mainOrder = [];
     const placed = new Set();
