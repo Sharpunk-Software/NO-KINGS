@@ -105,7 +105,7 @@
 <section id="buffs"></section>
 <section id="statusmarks">
   <h2 class="bf-tier">Status marks</h2>
-  <p class="sm-intro">What another piece's effect is doing to this one on the board — drawn in the tile's top-right corner, apart from this piece's own Buff badges, which sit low on the tile. Only Stunned and Smogged are red, a harm; Aura is amber, a benefit.</p>
+  <p class="sm-intro">What another piece's effect is doing to this one on the board — drawn in the tile's top-right corner, apart from this piece's own Buff badges, which sit low on the tile. Only Stunned and Gassed are red, a harm; Aura is amber, a benefit.</p>
   <div id="sm-rows"></div>
 </section>
 </main>
@@ -137,10 +137,10 @@ $('#buffs').innerHTML = TIERS.map(t => `
   ${PIECE_BUFFS.filter(b => b.tier === t).map(rowHTML).join('')}
 `).join('');
 
-// Status marks: Stunned, Smogged, Aura — board_view.gd's _draw_status_marks.
+// Status marks: Stunned, Gassed, Aura — board_view.gd's _draw_status_marks.
 // None has a PNG, so each badge is code-drawn (sm-badge), matching the
 // game's own fallback (paint_buff_badge): a black box, a 1px accent border,
-// the glyph in that colour. Smog/Aura reuse their catalogued Buff's own
+// the glyph in that colour. Tear Gas/Aura reuse their catalogued Buff's own
 // glyph and description, pulled from data (PIECE_BUFFS), the same way the
 // board does (BuffLogic.glyph_of); Stunned has no PIECE_BUFFS entry (the
 // game's own glyph_of("stunned") returns ""), so its glyph and colour are
@@ -150,8 +150,8 @@ const auraBuff = PIECE_BUFFS.find(b => b.key === 'aura');
 const STATUS_MARKS = [
   { name: 'Stunned', glyph: '⊘', col: '#f2594d', tag: 'Harm',
     meaning: "This piece can't act this turn." },
-  { name: 'Smogged', glyph: '≋', /* the board's Smog glyph (buff_logic.gd PIECE_BUFF_GLYPHS) */ col: '#f2594d', tag: 'Harm',
-    meaning: `Inside an enemy's Smog cloud — the Smog Buff's own effect: “${smogBuff.description}”` },
+  { name: 'Gassed', glyph: '≋', /* the board's Tear Gas glyph (buff_logic.gd PIECE_BUFF_GLYPHS) */ col: '#f2594d', tag: 'Harm',
+    meaning: `Inside an enemy's Tear Gas cloud — the Tear Gas Buff's own effect: “${smogBuff.description}”` },
   { name: 'Aura', glyph: '✳', /* the board's Aura glyph (buff_logic.gd PIECE_BUFF_GLYPHS) */ col: '#ffb826', tag: 'Benefit',
     meaning: `Inside a friendly Aura — the Aura Buff's own effect: “${auraBuff.description}”` },
 ];

@@ -72,7 +72,7 @@ const KITS = {
   // ---- LAUREL (issue 92) --------------------------------------------------
   nebuchadnezzebub: {
     power_name: "The Babylonian Exile",
-    power_desc: "Pieces you capture this wave never reach your Prison.",
+    power_desc: "Pieces you Capture this Wave escape before reaching the Lock-up.",
     power_key: "exile",
     ability_name: "The Dream of the Statue",
     ability_desc: "Your most valuable piece crumbles to its base form.",
@@ -80,33 +80,33 @@ const KITS = {
   },
   xerxius: {
     power_name: "The Countless Host",
-    power_desc: "The enemy takes 1 extra Action per turn this wave.",
+    power_desc: "The Deep State takes 1 extra Action per Turn this Wave.",
     power_key: "host",
     ability_name: "Whip the Hellespont",
-    ability_desc: "Pushes each of your pieces back one row, if the square behind it is free.",
+    ability_desc: "Pushes all your Pieces back one row.",
     ability_key: "whip",
   },
   qinshizuzu: {
     power_name: "The Great Wall",
-    power_desc: "Deploys cost $ this wave: half the piece's value.",
+    power_desc: "Deploys cost Money this Wave: half the Piece's value.",
     power_key: "wall",
     ability_name: "The Terracotta Army",
-    ability_desc: "3 more enemies arrive, copied from the wave's own pieces.",
+    ability_desc: "3 more officers summoned",
     ability_key: "terracotta",
   },
   neroth: {
     power_name: "Rome Burns",
-    power_desc: "Your $ gains are halved this wave.",
+    power_desc: "Your Money gains are halved this Wave.",
     power_key: "burns",
     ability_name: "The Fire of Rome",
-    ability_desc: "Destroys every Item you hold.",
+    ability_desc: "Destroys all your Gear.",
     ability_key: "fire",
   },
 
   // ---- HAT (issue 93) -----------------------------------------------------
   khandrax: {
     power_name: "No Fixed Cities",
-    power_desc: "You cannot merge this wave.",
+    power_desc: "You can't Merge this Wave.",
     power_key: "nomerge",
     ability_name: "The Silent Steppe",
     ability_desc: "Removes every Piece Buff from your pieces.",
@@ -114,7 +114,7 @@ const KITS = {
   },
   tamerzazel: {
     power_name: "Scorched Earth",
-    power_desc: "Your Score gains are halved this wave.",
+    power_desc: "Your Score gains are halved this Wave.",
     power_key: "scorched",
     ability_name: "The Pyramid of Skulls",
     ability_desc: "Destroys your 2 least valuable pieces.",
@@ -122,7 +122,7 @@ const KITS = {
   },
   ivanilith: {
     power_name: "The Oprichnina",
-    power_desc: "You cannot use Items this wave.",
+    power_desc: "You can't use Gear this Wave.",
     power_key: "noitems",
     ability_name: "Kill the Tsarevich",
     ability_desc: "A random piece of yours switches to the King's side.",
@@ -130,7 +130,7 @@ const KITS = {
   },
   napolemon: {
     power_name: "La Grande Armée",
-    power_desc: "Enemies arriving this wave carry 1 extra Piece Buff.",
+    power_desc: "State Police officers arriving this Wave carry 1 extra Piece Buff.",
     power_key: "grande",
     ability_name: "Artillery Barrage",
     ability_desc: "Destroys all your pieces in the column holding the most of them.",
@@ -140,15 +140,15 @@ const KITS = {
   // ---- UNIFORM (issue 93) -------------------------------------------------
   maoloch: {
     power_name: "Backyard Furnaces",
-    power_desc: "Pieces you deploy this wave arrive in their base form.",
+    power_desc: "Pieces you Deploy this Wave are downgraded to their base form.",
     power_key: "furnaces",
     ability_name: "The Long March",
-    ability_desc: "Every enemy piece but the King advances one row toward you, if the square is free.",
+    ability_desc: "All opposing Pieces advance one row toward you.",
     ability_key: "longmarch",
   },
   stalinox: {
     power_name: "The Purge",
-    power_desc: "You cannot apply Piece Buffs this wave.",
+    power_desc: "You can't apply Piece Buffs this Wave.",
     power_key: "purge",
     ability_name: "Order No. 227",
     ability_desc: "Not one step back. Destroys your pieces on your back row.",
@@ -156,15 +156,15 @@ const KITS = {
   },
   hitleroth: {
     power_name: "Total War",
-    power_desc: "Each piece you lose this wave costs $10.",
+    power_desc: "Each Piece you lose this Wave costs $10.",
     power_key: "totalwar",
     ability_name: "Total Mobilisation",
-    ability_desc: "The enemy takes 1 extra Action per turn for the rest of this wave.",
+    ability_desc: "The Deep State takes 1 extra Action per Turn for the rest of this Wave.",
     ability_key: "mobilise",
   },
   tojodeus: {
     power_name: "Kamikaze",
-    power_desc: "Each capture you make also destroys one of your pieces next to the capturing piece.",
+    power_desc: "Each time you Capture, one of your Pieces next to the capturer is destroyed.",
     power_key: "kamikaze",
     ability_name: "Total Attrition",
     ability_desc: "Halves your remaining Clock.",
@@ -176,7 +176,7 @@ const KITS = {
     power_name: "Tariff",
     // "10" is Tuning.KING_TARIFF_STACK_TURNS, spelled out: test_kings.gd and
     // tools/validate-data.mjs both fail if the two disagree.
-    power_desc: "Every 10 turns, another Tariff comes into force for the rest of this wave.",
+    power_desc: "Every 10 Turns, another Tariff comes into force for the rest of this Wave.",
     // ESCALATING (design 2026-09-09). Ordered by tier so the wave tightens rather than
     // opening at full strength: the six Mild Tariffs first, then the two Moderate ones.
     // Tariff on Gold Gain second (NO-95), so it lands at turn 10. Trumpus is the only King
@@ -193,7 +193,7 @@ const KITS = {
   },
   netanhyael: {
     power_name: "Iron Dome",
-    power_desc: "The King cannot be captured while any other enemy piece stands.",
+    power_desc: "The King can't be Captured while any of his Pieces still stands.",
     power_key: "dome",
     ability_name: "Targeted Strike",
     ability_desc: "Destroys your piece closest to the King.",
@@ -201,15 +201,15 @@ const KITS = {
   },
   putinazar: {
     power_name: "Annexation",
-    power_desc: "At the end of your turn, your pieces in the enemy half switch sides.",
+    power_desc: "At the end of your Turn, your Pieces in the Deep State's half switch sides.",
     power_key: "annex",
     ability_name: "Disinformation",
-    ability_desc: "Shuffles your pieces among the squares they stand on.",
+    ability_desc: "Shuffles your Pieces' positions on the board.",
     ability_key: "disinfo",
   },
   kimmerius: {
     power_name: "Juche",
-    power_desc: "The Shop is closed this wave.",
+    power_desc: "The Black Market is closed this Wave.",
     power_key: "juche",
     ability_name: "The Parade",
     ability_desc: "Destroys all your pieces in the 3x3 block holding the most of them.",
@@ -222,10 +222,10 @@ const KITS = {
   // total — standing rules included).
   larry: {
     power_name: "Larry's Rules",
-    power_desc: "PHASE 1: NO BLACK MARKET\nPHASE 2, at 2/3 of his agents left: NO DEPLOYS\nPHASE 3, at 1/3 left: NO ARTEFACTS",
+    power_desc: "PHASE 1: NO MARKET\nPHASE 2: NO DEPLOYS\nPHASE 3: NO ARTEFACTS",
     power_key: "larry",
     ability_name: "Confiscation",
-    ability_desc: "At the start of Phase 2 and 3, strips every Buff from your 2 most valuable Pieces.",
+    ability_desc: "At the start of Phases 2 and 3",
     ability_key: "confiscate",
   },
 };
