@@ -222,7 +222,7 @@ const KITS = {
   // total — standing rules included).
   larry: {
     power_name: "Larry's Rules",
-    power_desc: "The Shop is closed. At 2/3 of his army left: no Deploys. At 1/3: your Artefacts switch off.",
+    power_desc: "PHASE 1: NO BLACK MARKET\nPHASE 2, at 2/3 of his agents left: NO DEPLOYS\nPHASE 3, at 1/3 left: NO ARTEFACTS",
     power_key: "larry",
     ability_name: "Confiscation",
     ability_desc: "At the start of Phase 2 and 3, strips every Buff from your 2 most valuable Pieces.",
