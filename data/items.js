@@ -55,7 +55,7 @@ var ITEMS = [
     description: "Return any number of your pieces from the board to your Stock." },
   { key: "tactical_reposition", name: "Tactical Reposition", tier: "Tactical", target: "pair",
     fires: ["on_item_consume"],
-    description: "Move any Piece to an empty tile next to it." },
+    description: "Move any Piece to an empty tile adjacent to it." },
   { key: "air_strike", name: "Brick", tier: "Strategic", target: "tile",
     fires: ["on_item_consume", "on_destroy"],
     description: "Destroy an opposing Piece. No Score or Money." },
@@ -102,10 +102,10 @@ var PIECE_BUFFS = [
     description: "Blocks the next capture attempt on this piece. Both pieces stay put." },
   { key: "critical", name: "Critical", tier: "Tactical", model: "dormant",
     fires: ["on_buff_consume"],
-    description: "This piece's next capture scores double." },
+    description: "After this Piece's next move: Stun every opposing Piece adjacent to it." },
   { key: "multicapture", name: "Multicapture", tier: "Strategic", model: "dormant",
     fires: ["on_buff_consume", "on_capture", "on_score_change", "on_gold_change"],
-    description: "This Piece's next Capture also takes an opposing Piece next to the Captured one." },
+    description: "This Piece's next Capture also takes an opposing Piece adjacent to the Captured one." },
   { key: "blitz", name: "Blitz", tier: "Tactical", model: "dormant",
     fires: ["on_buff_consume"],
     description: "This piece's next move or capture costs no Action, even if it already moved this Turn." },
@@ -123,7 +123,7 @@ var PIECE_BUFFS = [
     description: "When this Piece is Captured, the attacker is Captured too." },
   { key: "range", name: "Range", tier: "Tactical", model: "dormant",
     fires: ["on_buff_consume"],
-    description: "Its next Capture can also reach any opposing Piece next to one it could Capture." },
+    description: "Its next Capture can also reach any opposing Piece adjacent to one it could Capture." },
   { key: "reflect", name: "Reflect", tier: "Decisive", model: "dormant",
     fires: ["on_buff_consume", "on_piece_lost"], suppresses: ["on_capture"],
     description: "Stops the next Capture attempt, then Captures the attacker and moves onto its tile." },
@@ -143,10 +143,10 @@ var PIECE_BUFFS = [
   { key: "aura", name: "Aura", tier: "Strategic", model: "timed", turns: 2,
     fires: [],
     // Max 2026-11-25 (Army rework): no longer doubles Score; adjacent allies' rides pass through pieces.
-    description: "For your next 2 Turns, your Pieces next to it can slide through other Pieces." },
+    description: "For your next 2 Turns, your Pieces adjacent to it can slide through other Pieces." },
   { key: "smog", name: "Tear Gas", tier: "Strategic", model: "timed", turns: 2,
     fires: [],
-    description: "For your next 2 Turns, opposing Pieces next to it move and Capture like a Pawn." },
+    description: "For your next 2 Turns, opposing Pieces adjacent to it move and Capture like a Pawn." },
   // Keyed "piece_bounty", NOT "bounty" — historically a legacy core Artefact
   // held that key. User ruling (issue 48, 2026-08-29): the Buff takes the NAME
   // "Bounty". Issue 69 removed that Artefact entirely; "piece_bounty" stays
