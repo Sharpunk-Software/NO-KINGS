@@ -72,7 +72,7 @@ const KITS = {
   // ---- LAUREL (issue 92) --------------------------------------------------
   nebuchadnezzebub: {
     power_name: "The Babylonian Exile",
-    power_desc: "Pieces you Capture this Wave escape before reaching the Lock-up.",
+    power_desc: "Pieces you Capture this Wave escape before reaching the Medic Tent.",
     power_key: "exile",
     ability_name: "The Dream of the Statue",
     ability_desc: "Your most valuable piece crumbles to its base form.",
@@ -109,7 +109,7 @@ const KITS = {
     power_desc: "You can't Merge this Wave.",
     power_key: "nomerge",
     ability_name: "The Silent Steppe",
-    ability_desc: "Removes every Piece Buff from your pieces.",
+    ability_desc: "Removes every Perk from your pieces.",
     ability_key: "strip",
   },
   tamerzazel: {
@@ -130,7 +130,7 @@ const KITS = {
   },
   napolemon: {
     power_name: "La Grande Armée",
-    power_desc: "State Police officers arriving this Wave carry 1 extra Piece Buff.",
+    power_desc: "State Police officers arriving this Wave carry 1 extra Perk.",
     power_key: "grande",
     ability_name: "Artillery Barrage",
     ability_desc: "Destroys all your pieces in the column holding the most of them.",
@@ -148,7 +148,7 @@ const KITS = {
   },
   stalinox: {
     power_name: "The Purge",
-    power_desc: "You can't apply Piece Buffs this Wave.",
+    power_desc: "You can't apply Perks this Wave.",
     power_key: "purge",
     ability_name: "Order No. 227",
     ability_desc: "Not one step back. Destroys your pieces on your back row.",
