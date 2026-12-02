@@ -44,11 +44,11 @@
    so their dollar figure is genuinely constant and ability_desc reads it straight from here. */
 const KING_ABILITIES = [
   { key: "move_cost", name: "Tariff on Move", tier: "Mild", kind: "action",
-    description: "Moves: 10% of piece value" },
+    description: "Moves: 10% of Piece value" },
   { key: "ability_cost", name: "Tariff on Gear", tier: "Mild", kind: "action",
     description: "Gear: +60% of its price" },
   { key: "capture_cost", name: "Tariff on Capture", tier: "Mild", kind: "action",
-    description: "Captures: 10% of the captured piece's value" },
+    description: "Captures: 10% of the Captured Piece's value" },
   { key: "pass_cost", name: "Tariff on Pass", tier: "Mild", kind: "action",
     description: "Pass: pay $10" },
   { key: "long_range_cost", name: "Tariff on Long-Range", tier: "Mild", kind: "action",
@@ -56,11 +56,11 @@ const KING_ABILITIES = [
   { key: "inflation", name: "Tariff on Money Gain", tier: "Mild", kind: "persistent",
     description: "Money gains −10% · stacks" },
   { key: "deploy_cost", name: "Tariff on Deploy", tier: "Moderate", kind: "action",
-    description: "Deploys: pay 60% of the piece's value" },
+    description: "Deploys: pay 60% of the Piece's value" },
   { key: "fuse_cost", name: "Tariff on Merge", tier: "Moderate", kind: "action",
     description: "Merges: pay $9" },
   { key: "diplomatic_visit", name: "Diplomatic Visit", tier: "Severe", kind: "oneoff",
-    description: "Destroys your most valuable piece" },
+    description: "Destroys your most valuable Piece." },
 ];
 
 if (typeof module !== "undefined" && module.exports) module.exports = { KING_ABILITIES };

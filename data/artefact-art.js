@@ -11,7 +11,7 @@ const ARTEFACT_ART = {
   "Capstone Polish": "game/assets/artefacts/capstone-polish.png",
   "CIA Exploding Cigar": "game/assets/artefacts/cia-exploding-cigar.png",
   "Cleopatra's Hairpin": "game/assets/artefacts/cleopatra-s-hairpin.png",
-  "Curtain Rods Bag (Rifle-Shaped)": "game/assets/artefacts/curtain-rods-bag-rifle-shaped.png",
+  "Rifle-Shaped Curtain Rods Bag": "game/assets/artefacts/curtain-rods-bag-rifle-shaped.png",
   "Daylight Savings Jar": "game/assets/artefacts/daylight-savings-jar.png",
   "Denazification Visa": "game/assets/artefacts/denazification-visa.png",
   "Denver Bunker Badge": "game/assets/artefacts/denver-bunker-timeshare.png",

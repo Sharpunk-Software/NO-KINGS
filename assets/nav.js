@@ -27,7 +27,7 @@
     ['fusion',       'fusion.html',           'Fusions'],
     ['inversion',    'inversion.html',        'Inversions'],
     ['artefacts',    'artefacts.html',        'Artefacts'],
-    ['buffs',        'buffs.html',            'Buffs'],
+    ['buffs',        'buffs.html',            'Perks'],
     ['encyclopedia', 'encyclopedia/index.html', 'Encyclopedia', 'gap'],
     ['diagrams',     'diagrams/auth/',        'Diagrams'],
     ['betza',        'betza.html',            'Betza']
