@@ -6,9 +6,11 @@
 
    From the Notion GDD "Kings" page (fetched 2026-08-27), four per costume tier.
 
-   NAMES (Max's ruling, 2026-09-27): `name` is the King's ONLY player-facing name,
-   everywhere — game and site. The 16 are Demon Kings ("Demon King Trumpus"); Larry is
-   "King of Tyrants Larry". The real figures each King is drawn from live in Notion only
+   NAMES (NO-547, Max 2026-12-07): each Demon King has two name forms. `short_name` ("Rumpus")
+   is the IN-GAME name (board, banners, HUD, King headers, end screens); `guide_name`
+   ("T.Rumpus") is for the Guide and mentions (run history, Kings beaten, the reference site,
+   catalog text). `name` ("Demon King Trumpus") is the old full label, no longer displayed.
+   Larry has `name` only ("King of Tyrants Larry"): both forms read the same. The real figures each King is drawn from live in Notion only
    (Max, 2026-09-29: "keep real names in Notion as the inspiration, but remove all mentions
    outside Notion"). `id` is the Demon name in snake_case (Max, 2026-09-29: "migrate the
    keys"; save_config.gd's v3 -> v4 step moved saves off the old ids). Ids are saved and
@@ -20,28 +22,28 @@
    Kings in shuffled order at the waves in WAVES.kings. */
 const ROSTER = {
   laurel: [
-    { id: "nebuchadnezzebub", name: "Demon King Nebuchadnezzebub" },
-    { id: "xerxius", name: "Demon King Xerxius" },
-    { id: "qinshizuzu", name: "Demon King QinShiZuzu" },
-    { id: "neroth", name: "Demon King Neroth" },
+    { id: "nebuchadnezzebub", name: "Demon King Nebuchadnezzebub", guide_name: "N.Ebuchadnezzebub", short_name: "Ebuchadnezzebub" },
+    { id: "xerxius", name: "Demon King Xerxius", guide_name: "X.Erxius", short_name: "Erxius" },
+    { id: "qinshizuzu", name: "Demon King QinShiZuzu", guide_name: "Q.InShiZuzu", short_name: "InShiZuzu" },
+    { id: "neroth", name: "Demon King Neroth", guide_name: "N.Eroth", short_name: "Eroth" },
   ],
   hat: [
-    { id: "khandrax", name: "Demon King Khandrax" },
-    { id: "tamerzazel", name: "Demon King Tamerzazel" },
-    { id: "ivanilith", name: "Demon King Ivanilith" },
-    { id: "napolemon", name: "Demon King Napolemon" },
+    { id: "khandrax", name: "Demon King Khandrax", guide_name: "K.Handrax", short_name: "Handrax" },
+    { id: "tamerzazel", name: "Demon King Tamerzazel", guide_name: "T.Amerzazel", short_name: "Amerzazel" },
+    { id: "ivanilith", name: "Demon King Ivanilith", guide_name: "I.Vanilith", short_name: "Vanilith" },
+    { id: "napolemon", name: "Demon King Napolemon", guide_name: "N.Apolemon", short_name: "Apolemon" },
   ],
   uniform: [
-    { id: "maoloch", name: "Demon King Maoloch" },
-    { id: "stalinox", name: "Demon King Stalinox" },
-    { id: "hitleroth", name: "Demon King Hitleroth" },
-    { id: "tojodeus", name: "Demon King Tojodeus" },
+    { id: "maoloch", name: "Demon King Maoloch", guide_name: "M.Aoloch", short_name: "Aoloch" },
+    { id: "stalinox", name: "Demon King Stalinox", guide_name: "S.Talinox", short_name: "Talinox" },
+    { id: "hitleroth", name: "Demon King Hitleroth", guide_name: "H.Itleroth", short_name: "Itleroth" },
+    { id: "tojodeus", name: "Demon King Tojodeus", guide_name: "T.Ojodeus", short_name: "Ojodeus" },
   ],
   suit: [
-    { id: "trumpus", name: "Demon King Trumpus" },
-    { id: "netanhyael", name: "Demon King Netanhyael" },
-    { id: "putinazar", name: "Demon King Putinazar" },
-    { id: "kimmerius", name: "Demon King Kimmerius" },
+    { id: "trumpus", name: "Demon King Trumpus", guide_name: "T.Rumpus", short_name: "Rumpus" },
+    { id: "netanhyael", name: "Demon King Netanhyael", guide_name: "N.Etanhyael", short_name: "Etanhyael" },
+    { id: "putinazar", name: "Demon King Putinazar", guide_name: "P.Utinazar", short_name: "Utinazar" },
+    { id: "kimmerius", name: "Demon King Kimmerius", guide_name: "K.Immerius", short_name: "Immerius" },
   ],
 };
 
