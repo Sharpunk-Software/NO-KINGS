@@ -22,8 +22,8 @@
  *  That is expected, not drift: the King is the boss piece, never a codex
  *  entry, and the pages this file feeds (codex / merges / fusion /
  *  inversion) have nothing to say about a piece with no Family, no fusion and
- *  no inverse. It exists on the game side only (game/assets/pieces/king.svg,
- *  the one piece still on the monochrome-art fallback path).
+ *  no inverse. It exists on the game side only: every King draws his own
+ *  painted art (game/assets/kings/).
  * ============================================================ */
 var PIECES_CODEX = [
     {
