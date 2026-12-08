@@ -10,7 +10,9 @@
    is the IN-GAME name (board, banners, HUD, King headers, end screens); `guide_name`
    ("T.Rumpus") is for the Guide and mentions (run history, Kings beaten, the reference site,
    catalog text). `name` ("Demon King Trumpus") is the old full label, no longer displayed.
-   Larry has `name` only ("King of Tyrants Larry"): both forms read the same. The real figures each King is drawn from live in Notion only
+   Larry has `name` only ("Illumilarrius Lux Aeterna", Max 2026-12-08, NO-510): both forms read the
+   same, no short form; before he unlocks the King picker titles him "King of Tyrants"
+   (UI_LARRY_LOCKED_TITLE). The real figures each King is drawn from live in Notion only
    (Max, 2026-09-29: "keep real names in Notion as the inspiration, but remove all mentions
    outside Notion"). `id` is the Demon name in snake_case (Max, 2026-09-29: "migrate the
    keys"; save_config.gd's v3 -> v4 step moved saves off the old ids). Ids are saved and
@@ -50,7 +52,7 @@ const ROSTER = {
 /* LARRY — the 17th boss, at wave 201 (NO-7). DELIBERATELY OUTSIDE ROSTER: roll_run
    shuffles all four entries of the tier it draws, so a Larry inside it could turn up at
    wave 50. He is selected BY WAVE NUMBER, never by the tier draw. */
-const LARRY = { id: "larry", name: "King of Tyrants Larry" };
+const LARRY = { id: "larry", name: "Illumilarrius Lux Aeterna" };
 
 /* Which wave each King fights at. NOT exported to the game — game/data/waves.gd is the
    source there (its "king" rows and LARRY_WAVE); tools/validate-data.mjs checks this
@@ -223,7 +225,7 @@ const KITS = {
   // Curfew (no Deploy from Stock), P3 + Censorship (Artefacts switch off,
   // total — standing rules included).
   larry: {
-    power_name: "Larry's Rules",
+    power_name: "Illumilarrius Lux Aeterna's Rules",
     power_desc: "PHASE 1: NO BLACK MARKET\nPHASE 2: NO DEPLOYS\nPHASE 3: NO ARTEFACTS",
     power_key: "larry",
     ability_name: "Confiscation",

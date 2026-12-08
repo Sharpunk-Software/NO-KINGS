@@ -56,7 +56,7 @@ const KING_ABILITIES = [
   { key: "inflation", name: "Tariff on Money Gain", tier: "Mild", kind: "persistent",
     description: "Money gains −10% · stacks" },
   { key: "deploy_cost", name: "Tariff on Deploy", tier: "Moderate", kind: "action",
-    description: "Deploys: pay 60% of the Piece's value" },
+    description: "Deploys: pay 60% of the Piece's current price" },
   { key: "fuse_cost", name: "Tariff on Merge", tier: "Moderate", kind: "action",
     description: "Merges: pay $9" },
   { key: "diplomatic_visit", name: "Diplomatic Visit", tier: "Severe", kind: "oneoff",
