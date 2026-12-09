@@ -113,7 +113,7 @@ const KITS = {
     power_desc: "You can't Merge this Wave.",
     power_key: "nomerge",
     ability_name: "The Silent Steppe",
-    ability_desc: "Removes every Perk from your Pieces.",
+    ability_desc: "Removes every Bonus from your Pieces.",
     ability_key: "strip",
   },
   tamerzazel: {
@@ -134,7 +134,7 @@ const KITS = {
   },
   napolemon: {
     power_name: "La Grande Armée",
-    power_desc: "State Police officers arriving this Wave get 1 extra Perk.",
+    power_desc: "State Police officers arriving this Wave get 1 extra Bonus.",
     power_key: "grande",
     ability_name: "Artillery Barrage",
     ability_desc: "Destroys all your Pieces in the column holding the most of them.",
@@ -152,7 +152,7 @@ const KITS = {
   },
   stalinox: {
     power_name: "The Purge",
-    power_desc: "Your Pieces can't get Perks this Wave.",
+    power_desc: "Your Pieces can't get Bonuses this Wave.",
     power_key: "purge",
     ability_name: "Order No. 227",
     ability_desc: "Not one step back. Destroys your Pieces on your Back Line.",
@@ -229,7 +229,7 @@ const KITS = {
     power_desc: "PHASE 1: NO BLACK MARKET\nPHASE 2: NO DEPLOYS\nPHASE 3: NO ARTEFACTS",
     power_key: "larry",
     ability_name: "Confiscation",
-    ability_desc: "At the start of Phases 2 and 3: removes every Perk from your 2 most valuable Pieces.",
+    ability_desc: "At the start of Phases 2 and 3: removes every Bonus from your 2 most valuable Pieces.",
     ability_key: "confiscate",
   },
 };

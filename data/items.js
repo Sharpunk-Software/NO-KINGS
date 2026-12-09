@@ -64,7 +64,7 @@ var ITEMS = [
     description: "Destroy an opposing Piece one of yours can Capture. No Score or Money." },
   { key: "radar_jamming", name: "Saline Eye Wash", tier: "Strategic", target: "tile",
     fires: ["on_item_consume", "on_buff_removal"],
-    description: "Remove every Perk and Drawback from a Piece." },
+    description: "Remove every Bonus and Malus from a Piece." },
   { key: "rapid_deployment", name: "Flash Mob", tier: "Strategic", target: "pair",
     fires: ["on_item_consume"],
     description: "Move one of your Pieces to any Deploy tile." },
@@ -79,7 +79,7 @@ var ITEMS = [
     description: "Up to 2 of your Pieces get Counter Attack." },
   { key: "buff_box", name: "Perk Pack", tier: "Strategic", target: "tile",
     fires: ["on_item_consume", "on_buff_apply"],
-    description: "Pick 1 of 3 Perks, then pick any Piece to get it." },
+    description: "Pick 1 of 3 Bonuses, then pick any Piece to get it." },
   // Feedback 2026-10-17: Ctrl+Z for a Turn. fires nothing: game.gd's _rewind
   // restores the previous Turn's snapshot instead of passing through
   // _consume_item, since the restore would erase whatever a hook did there.
