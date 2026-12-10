@@ -95,7 +95,19 @@ const ARTEFACT_ART = {
   "Snowden's Rubik's Cube": "game/assets/artefacts/snowden-s-rubik-s-cube.png",
   "Templar Debit Card": "game/assets/artefacts/templar-debit-card.png",
   "Trojan Horse Assembly Manual": "game/assets/artefacts/trojan-horse-assembly-manual.png",
-  "Voynich Dictionary": "game/assets/artefacts/voynich-dictionary.png"
+  "Voynich Dictionary": "game/assets/artefacts/voynich-dictionary.png",
+  "Noah's Ark Bunkbed": "game/assets/artefacts/noahs-ark-bunkbed.png",
+  "Phantom Punch Glove": "game/assets/artefacts/phantom-punch-glove.png",
+  "Elvish Hard Hat": "game/assets/artefacts/elvish-hard-hat.png",
+  "Money Printer Service Manual": "game/assets/artefacts/money-printer-service-manual.png",
+  "Xenu OT III Season Pass": "game/assets/artefacts/xenu-ot-iii-season-pass.png",
+  "Déjà Vu Glitch": "game/assets/artefacts/deja-vu-glitch.png",
+  "Holy Grail Coaster": "game/assets/artefacts/holy-grail-coaster.png",
+  "Rothschild Family Agenda": "game/assets/artefacts/rothschild-family-agenda.png",
+  "Bovine Tractor Beam": "game/assets/artefacts/bovine-tractor-beam.png",
+  "Spare Organ Receipt": "game/assets/artefacts/spare-organ-receipt.png",
+  "Golden Buddha Bobblehead": "game/assets/artefacts/golden-buddha-bobblehead.png",
+  "Alien Pet Rocks": "game/assets/artefacts/alien-pet-rocks.png"
 };
 
 if (typeof module !== "undefined" && module.exports) {
