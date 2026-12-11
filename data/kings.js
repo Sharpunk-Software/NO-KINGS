@@ -55,7 +55,7 @@ const ROSTER = {
 const LARRY = { id: "larry", name: "Illumilarrius Lux Aeterna" };
 
 /* Which wave each King fights at. NOT exported to the game — game/data/waves.gd is the
-   source there (its "king" rows and LARRY_WAVE); tools/validate-data.mjs checks this
+   source there (its KING_WAVES and LARRY_WAVE); tools/validate-data.mjs checks this
    against it. Kept here for the site. Wave 50 is the win condition; 51-200 are Endless,
    so Kings 2-4 are post-win content. */
 const WAVES = { kings: [50, 100, 150, 200], larry: 201 };
