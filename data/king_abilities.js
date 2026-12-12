@@ -1,4 +1,4 @@
-/* King Abilities (Tariffs) catalog — the canonical source. tools/export-game-king-abilities.mjs
+/* King Abilities (Tariffs) catalog — the canonical source. tools/export-game-catalogs.mjs
    writes game/data/king_abilities.json, which game/data/king_abilities.gd loads (moved out
    of king_abilities.gd's GDScript const 2026-09-29, keys and values unchanged). Run
    `node tools/gen-all.mjs` after editing; CI fails if the JSON is stale.

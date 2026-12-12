@@ -1,4 +1,4 @@
-/* The twelve Mobs (Armies) — the canonical source. tools/export-game-armies.mjs writes
+/* The twelve Mobs (Armies) — the canonical source. tools/export-game-catalogs.mjs writes
    game/data/armies.json, which game/scripts/armies.gd (CATALOG) and game/scripts/tuning.gd
    (ARMIES, START_RESERVE_KIT) load (moved out of their GDScript consts 2026-12-11, #290 slice 9;
    keys, order and values unchanged). Run `node tools/gen-all.mjs` after editing; CI fails if the

@@ -1,4 +1,4 @@
-/* The 16-King cast + Larry — the canonical source. tools/export-game-kings.mjs writes
+/* The 16-King cast + Larry — the canonical source. tools/export-game-catalogs.mjs writes
    game/data/kings.json (ROSTER, LARRY, KITS), which game/data/kings.gd loads (moved out of
    kings.gd's GDScript consts 2026-09-29, keys and values unchanged). Selection, Powers and
    Abilities — all LOGIC — stay in kings.gd. Run `node tools/gen-all.mjs` after editing; CI

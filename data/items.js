@@ -1,4 +1,4 @@
-/* Items + Piece Buffs catalog — the canonical source. tools/export-game-items.mjs
+/* Items + Piece Buffs catalog — the canonical source. tools/export-game-catalogs.mjs
    writes game/data/items.json, which game/data/items.gd loads (moved out of
    items.gd's GDScript consts 2026-09-28, keys and values unchanged). Run
    `node tools/gen-all.mjs` after editing; CI fails if the JSON is stale.
