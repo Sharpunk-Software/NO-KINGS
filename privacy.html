@@ -56,15 +56,16 @@
 </header>
 
 <main class="doc">
-  <p class="stamp">Last updated: 29 November 2026 · Applies to the NO KINGS mobile game.</p>
+  <p class="stamp">Last updated: 15 December 2026 · Applies to the NO KINGS mobile game.</p>
 
   <div class="callout">
-    <p><strong>The short version.</strong> NO KINGS has no servers, no analytics, no ad network
-    and no third-party tracking. Everything the game stores stays on your device unless you
-    choose to sign in to Google Play Games (Android) or Game Center (iOS). Even then, your
-    saves go to <em>your own</em> Google or Apple account storage, not to us. We never receive
-    them. The one exception is feedback you choose to send through the Google Form described
-    below.</p>
+    <p><strong>The short version.</strong> NO KINGS has no servers and no analytics. Its ads are
+    optional rewarded ads served by Google AdMob, which collects device data to show and measure
+    them (see <a href="#ads">Rewarded ads</a>). Everything the game itself stores stays on your
+    device unless you choose to sign in to Google Play Games (Android) or Game Center (iOS). Even
+    then, your saves go to <em>your own</em> Google or Apple account storage, not to us. We never
+    receive them. The one other exception is feedback you choose to send through the Google Form
+    described below.</p>
   </div>
 
   <h2>Who is responsible</h2>
@@ -169,6 +170,33 @@
   privacy policy</a>, and Sharpunk reads the responses. Sending feedback is optional. To have a
   response deleted, write to <a href="mailto:sharpunk.soft@gmail.com">sharpunk.soft@gmail.com</a>.</p>
 
+  <h2 id="ads">Rewarded ads (Google AdMob)</h2>
+  <p>The game offers optional rewarded ads: the Black Market's Ad Box and the one “Watch an Ad”
+  retry after your first loss in a run. An ad plays only when you tap one of them. They are
+  served by Google AdMob (Google Ireland Limited for players in the EEA, UK and Switzerland, Google
+  LLC elsewhere).</p>
+  <p>To deliver ads, measure them and prevent fraud, the Google Mobile Ads SDK in the game collects
+  and shares with Google: your IP address (which gives an approximate location), your device's
+  advertising identifier (the Android advertising ID, or Apple's IDFA only if you allow tracking),
+  the app-set ID, ad interactions, and diagnostic and crash data about the ads. Sharpunk never
+  receives any of it. Google describes this at
+  <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How
+  Google uses information from sites or apps that use our services</a>, under
+  <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>.</p>
+  <h3>Your choices</h3>
+  <ul>
+    <li><strong>Consent (EEA, UK, Switzerland):</strong> Google's consent message asks you at launch
+      whether ads may be personalised. To change your answer later, open <strong>Settings &gt;
+      Privacy choices</strong> in the game.</li>
+    <li><strong>Tracking (iOS):</strong> the game may ask whether it can track you across other
+      companies' apps. Answering no changes nothing in the game; ads are then not personalised
+      with your IDFA. Change it any time in iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+    <li><strong>Advertising ID (Android):</strong> reset or delete it in your device's settings
+      (Settings &gt; Privacy &gt; Ads, or Google &gt; Ads).</li>
+    <li>Not watching ads at all is always possible: nothing in the game requires one.</li>
+  </ul>
+  <p>Google may process this data outside the European Union, under Google's own safeguards.</p>
+
   <h2>Update check</h2>
   <p>At launch the game downloads one small public file, <code>nokings.sharpunk.com/version.json</code>,
   to see whether a newer version exists: an anonymous request that sends nothing about you or your
@@ -177,9 +205,8 @@
   <h2>What the game does not do</h2>
   <ul>
     <li>No analytics or telemetry SDK of any kind.</li>
-    <li>No advertising network, and no advertising identifier is read. Test builds show a placeholder “watch an ad” screen that the game draws itself: it loads nothing and sends nothing.</li>
     <li>No crash-reporting service.</li>
-    <li>No social, attribution or marketing SDKs.</li>
+    <li>No social or attribution SDKs, and no advertising SDK other than Google AdMob for the rewarded ads above.</li>
     <li>No sale or sharing of personal data: there is none to sell.</li>
   </ul>
 
@@ -212,8 +239,8 @@
   <h2>Children</h2>
   <p>NO KINGS is intended for players aged 13 and over, and is declared to Google Play with the
   target age groups 13–15, 16–17 and 18 and over. It is not directed at children and does not
-  knowingly collect data from them; in practice it collects nothing from anyone, because
-  nothing reaches us at all.</p>
+  knowingly collect data from them; in practice Sharpunk collects nothing from anyone, because
+  nothing reaches us at all. The rewarded ads are not configured as directed at children.</p>
   <p>In France the age of valid consent for online services is 15. A player under that age
   should have a parent or guardian read this policy before signing in to Google Play Games or
   Game Center. Declining to sign in costs nothing but cloud saves and leaderboards, and stops
