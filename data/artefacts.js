@@ -212,7 +212,7 @@ var ARTEFACTS = [
     conspiracy: "FEMA camps", url: "https://en.wikipedia.org/wiki/FEMA_camps_conspiracy_theory",
     summary: "The claim that FEMA quietly maintains a network of detention camps, waiting for the day of martial law. Every fenced federal lot photographed from a car window becomes evidence." },
   { name: "FIFA Complimentary Yacht", key: "fifa-complimentary-yacht", rarity: "Common", type: "Trigger", bonus: ["Special"], status: "KEEP", implemented: true,
-    effect: "On 5-Wave Milestone: open a random Box.",
+    effect: "Every 5 Waves: open a random Box.",
     conspiracy: "The FIFA corruption case", url: "https://en.wikipedia.org/wiki/2015_FIFA_corruption_case",
     summary: "Dawn raids on a Zurich luxury hotel, 2015: football's governing body indicted for decades of bribes, World Cup votes sold for cash, watches and better. The yacht is a small token of appreciation for your continued cooperation." },
   { name: "Fort Knox IOU", key: "fort-knox-iou", rarity: "Uncommon", type: "Trigger", bonus: ["Black Market"], status: "KEEP", implemented: true,

@@ -40,8 +40,9 @@
    stacks) it builds the text from the live Tuning constant / held count instead, so the %
    shown can never go stale the way a hardcoded one would. The `description` for those six
    is unreachable through the normal render path; kept as catalog documentation only.
-   fuse_cost/pass_cost ARE still flat (their base is a Tuning constant, not a piece value),
-   so their dollar figure is genuinely constant and ability_desc reads it straight from here. */
+   pass_cost IS still flat (its base is a Tuning constant, not a piece value), so its dollar
+   figure is genuinely constant and ability_desc reads it straight from here. fuse_cost charges
+   TARIFF_FUSE_PCT of the Merge price and is built in ability_desc too. */
 const KING_ABILITIES = [
   { key: "move_cost", name: "Tariff on Move", tier: "Mild", kind: "action",
     description: "Moves: 10% of Piece value" },
@@ -58,7 +59,7 @@ const KING_ABILITIES = [
   { key: "deploy_cost", name: "Tariff on Deploy", tier: "Moderate", kind: "action",
     description: "Deploys: pay 60% of the Piece's current price" },
   { key: "fuse_cost", name: "Tariff on Merge", tier: "Moderate", kind: "action",
-    description: "Merges: pay $9" },
+    description: "Merges: +60% of the Merge price" },
   { key: "diplomatic_visit", name: "Diplomatic Visit", tier: "Severe", kind: "oneoff",
     description: "Destroys your most valuable Piece." },
 ];
