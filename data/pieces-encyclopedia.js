@@ -36,7 +36,7 @@ var PIECES_ENCYCLOPEDIA = [
     },
     {
       id: 'rook',
-      value: 50,
+      value: 60,
       family: 'sliders',
       name: 'Rook',
       aliases: ['Castle'],
@@ -129,7 +129,7 @@ var PIECES_ENCYCLOPEDIA = [
     },
     {
       id: 'chancellor',
-      value: 80,
+      value: 90,
       family: 'compounds',
       name: 'Chancellor',
       aliases: ['Marshall', 'Marshal', 'Empress', 'Concubine'],
@@ -330,7 +330,7 @@ var PIECES_ENCYCLOPEDIA = [
     },
     {
       id: 'dragon-king',
-      value: 70,
+      value: 80,
       family: 'compounds',
       name: 'Dragon King',
       aliases: ['Promoted Rook', 'Ryūō'],
@@ -884,7 +884,7 @@ var PIECES_ENCYCLOPEDIA = [
     },
     {
       id: 'gryphon',
-      value: 60,
+      value: 70,
       family: 'others',
       name: 'Gryphon',
       aliases: ['Aanca', 'Eagle (Grant Acedrex)'],
@@ -1591,7 +1591,7 @@ var PIECES_ENCYCLOPEDIA = [
     },
     {
       id: 'raven',
-      value: 90,
+      value: 100,
       family: 'compounds',
       name: 'Raven',
       aliases: ['Waran'],

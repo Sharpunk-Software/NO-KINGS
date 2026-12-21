@@ -308,7 +308,7 @@ var PIECES_CODEX = [
     },
     {
       id: 'rook',
-      value: 50,
+      value: 60,
       family: 'sliders',
       name: 'Rook',
       original_name: 'Rook',
@@ -325,7 +325,7 @@ var PIECES_CODEX = [
     },
     {
       id: 'dragon-king',
-      value: 70,
+      value: 80,
       family: 'compounds',
       name: 'Drakehold',
       original_name: 'Dragon King',
@@ -343,7 +343,7 @@ var PIECES_CODEX = [
     },
     {
       id: 'chancellor',
-      value: 80,
+      value: 90,
       family: 'compounds',
       name: 'Dragonlord',
       original_name: 'Chancellor',
@@ -642,7 +642,7 @@ var PIECES_CODEX = [
     },
     {
       id: 'gryphon',
-      value: 60,
+      value: 70,
       family: 'others',
       name: 'Quetzalcoatl',
       original_name: 'Gryphon',
@@ -747,7 +747,7 @@ var PIECES_CODEX = [
     },
     {
       id: 'raven',
-      value: 90,
+      value: 100,
       family: 'compounds',
       name: 'Lich',
       original_name: 'Raven',
