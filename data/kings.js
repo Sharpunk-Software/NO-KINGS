@@ -8,7 +8,7 @@
 
    NAMES (NO-547, Max 2026-12-07): each Demon King has two name forms. `short_name` ("Rumpus")
    is the IN-GAME name (board, banners, HUD, King headers, end screens); `guide_name`
-   ("T.Rumpus") is for the Guide and mentions (run history, Kings beaten, the reference site,
+   ("Rumpus.T", the letter last since Max 2026-12-22) is for the Guide and mentions (run history, Kings beaten, the reference site,
    catalog text). `name` ("Demon King Trumpus") is the old full label, no longer displayed.
    Larry has `name` only ("Illumilarrius Lux Aeterna", Max 2026-12-08, NO-510): both forms read the
    same, no short form; before he unlocks the King picker titles him "King of Tyrants"
@@ -24,28 +24,28 @@
    Kings in shuffled order at the waves in WAVES.kings. */
 const ROSTER = {
   laurel: [
-    { id: "nebuchadnezzebub", name: "Demon King Nebuchadnezzebub", guide_name: "N.Ebuchadnezzebub", short_name: "Ebuchadnezzebub" },
-    { id: "xerxius", name: "Demon King Xerxius", guide_name: "X.Erxius", short_name: "Erxius" },
-    { id: "qinshizuzu", name: "Demon King QinShiZuzu", guide_name: "Q.InShiZuzu", short_name: "InShiZuzu" },
-    { id: "neroth", name: "Demon King Neroth", guide_name: "N.Eroth", short_name: "Eroth" },
+    { id: "nebuchadnezzebub", name: "Demon King Nebuchadnezzebub", guide_name: "Ebuchadnezzebub.N", short_name: "Ebuchadnezzebub" },
+    { id: "xerxius", name: "Demon King Xerxius", guide_name: "Erxius.X", short_name: "Erxius" },
+    { id: "qinshizuzu", name: "Demon King QinShiZuzu", guide_name: "InShiZuzu.Q", short_name: "InShiZuzu" },
+    { id: "neroth", name: "Demon King Neroth", guide_name: "Eroth.N", short_name: "Eroth" },
   ],
   hat: [
-    { id: "khandrax", name: "Demon King Khandrax", guide_name: "K.Handrax", short_name: "Handrax" },
-    { id: "tamerzazel", name: "Demon King Tamerzazel", guide_name: "T.Amerzazel", short_name: "Amerzazel" },
-    { id: "ivanilith", name: "Demon King Ivanilith", guide_name: "I.Vanilith", short_name: "Vanilith" },
-    { id: "napolemon", name: "Demon King Napolemon", guide_name: "N.Apolemon", short_name: "Apolemon" },
+    { id: "khandrax", name: "Demon King Khandrax", guide_name: "Handrax.K", short_name: "Handrax" },
+    { id: "tamerzazel", name: "Demon King Tamerzazel", guide_name: "Amerzazel.T", short_name: "Amerzazel" },
+    { id: "ivanilith", name: "Demon King Ivanilith", guide_name: "Vanilith.I", short_name: "Vanilith" },
+    { id: "napolemon", name: "Demon King Napolemon", guide_name: "Apolemon.N", short_name: "Apolemon" },
   ],
   uniform: [
-    { id: "maoloch", name: "Demon King Maoloch", guide_name: "M.Aoloch", short_name: "Aoloch" },
-    { id: "stalinox", name: "Demon King Stalinox", guide_name: "S.Talinox", short_name: "Talinox" },
-    { id: "hitleroth", name: "Demon King Hitleroth", guide_name: "H.Itleroth", short_name: "Itleroth" },
-    { id: "tojodeus", name: "Demon King Tojodeus", guide_name: "T.Ojodeus", short_name: "Ojodeus" },
+    { id: "maoloch", name: "Demon King Maoloch", guide_name: "Aoloch.M", short_name: "Aoloch" },
+    { id: "stalinox", name: "Demon King Stalinox", guide_name: "Talinox.S", short_name: "Talinox" },
+    { id: "hitleroth", name: "Demon King Hitleroth", guide_name: "Itleroth.H", short_name: "Itleroth" },
+    { id: "tojodeus", name: "Demon King Tojodeus", guide_name: "Ojodeus.T", short_name: "Ojodeus" },
   ],
   suit: [
-    { id: "trumpus", name: "Demon King Trumpus", guide_name: "T.Rumpus", short_name: "Rumpus" },
-    { id: "netanhyael", name: "Demon King Netanhyael", guide_name: "N.Etanhyael", short_name: "Etanhyael" },
-    { id: "putinazar", name: "Demon King Putinazar", guide_name: "P.Utinazar", short_name: "Utinazar" },
-    { id: "kimmerius", name: "Demon King Kimmerius", guide_name: "K.Immerius", short_name: "Immerius" },
+    { id: "trumpus", name: "Demon King Trumpus", guide_name: "Rumpus.T", short_name: "Rumpus" },
+    { id: "netanhyael", name: "Demon King Netanhyael", guide_name: "Etanhyael.N", short_name: "Etanhyael" },
+    { id: "putinazar", name: "Demon King Putinazar", guide_name: "Utinazar.P", short_name: "Utinazar" },
+    { id: "kimmerius", name: "Demon King Kimmerius", guide_name: "Immerius.K", short_name: "Immerius" },
   ],
 };
 
