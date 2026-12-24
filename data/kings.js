@@ -6,16 +6,17 @@
 
    From the Notion GDD "Kings" page (fetched 2026-08-27), four per costume tier.
 
-   NAMES (NO-547, Max 2026-12-07): each Demon King has two name forms. `short_name` ("Rumpus")
+   NAMES (NO-547, Max 2026-12-07): each Demon King has two name forms, and neither writes him
+   whole (#629, Max 2026-12-24: not in comments, ids or file names either). `name` ("Rumpus")
    is the IN-GAME name (board, banners, HUD, King headers, end screens); `guide_name`
    ("Rumpus.T", the letter last since Max 2026-12-22) is for the Guide and mentions (run history, Kings beaten, the reference site,
-   catalog text). `name` ("Demon King Trumpus") is the old full label, no longer displayed.
+   catalog text).
    Larry has `name` only ("Illumilarrius Lux Aeterna", Max 2026-12-08, NO-510): both forms read the
    same, no short form; before he unlocks the King picker titles him "King of Tyrants"
    (UI_LARRY_LOCKED_TITLE). The real figures each King is drawn from live in Notion only
    (Max, 2026-09-29: "keep real names in Notion as the inspiration, but remove all mentions
-   outside Notion"). `id` is the Demon name in snake_case (Max, 2026-09-29: "migrate the
-   keys"; save_config.gd's v3 -> v4 step moved saves off the old ids). Ids are saved and
+   outside Notion"). `id` is `name` in snake_case (Max, 2026-09-29: "migrate the
+   keys"; save_config.gd's v3 -> v4 and v5 -> v6 steps moved saves off the old ids). Ids are saved and
    keyed on, so never rename one without a save migration. The game
    uppercases names at display (Kings.name_of); the data stays title case. */
 
@@ -24,28 +25,28 @@
    Kings in shuffled order at the waves in WAVES.kings. */
 const ROSTER = {
   laurel: [
-    { id: "nebuchadnezzebub", name: "Demon King Nebuchadnezzebub", guide_name: "Ebuchadnezzebub.N", short_name: "Ebuchadnezzebub" },
-    { id: "xerxius", name: "Demon King Xerxius", guide_name: "Erxius.X", short_name: "Erxius" },
-    { id: "qinshizuzu", name: "Demon King QinShiZuzu", guide_name: "InShiZuzu.Q", short_name: "InShiZuzu" },
-    { id: "neroth", name: "Demon King Neroth", guide_name: "Eroth.N", short_name: "Eroth" },
+    { id: "ebuchadnezzebub", name: "Ebuchadnezzebub", guide_name: "Ebuchadnezzebub.N" },
+    { id: "erxius", name: "Erxius", guide_name: "Erxius.X" },
+    { id: "inshizuzu", name: "InShiZuzu", guide_name: "InShiZuzu.Q" },
+    { id: "eroth", name: "Eroth", guide_name: "Eroth.N" },
   ],
   hat: [
-    { id: "khandrax", name: "Demon King Khandrax", guide_name: "Handrax.K", short_name: "Handrax" },
-    { id: "tamerzazel", name: "Demon King Tamerzazel", guide_name: "Amerzazel.T", short_name: "Amerzazel" },
-    { id: "ivanilith", name: "Demon King Ivanilith", guide_name: "Vanilith.I", short_name: "Vanilith" },
-    { id: "napolemon", name: "Demon King Napolemon", guide_name: "Apolemon.N", short_name: "Apolemon" },
+    { id: "handrax", name: "Handrax", guide_name: "Handrax.K" },
+    { id: "amerzazel", name: "Amerzazel", guide_name: "Amerzazel.T" },
+    { id: "vanilith", name: "Vanilith", guide_name: "Vanilith.I" },
+    { id: "apolemon", name: "Apolemon", guide_name: "Apolemon.N" },
   ],
   uniform: [
-    { id: "maoloch", name: "Demon King Maoloch", guide_name: "Aoloch.M", short_name: "Aoloch" },
-    { id: "stalinox", name: "Demon King Stalinox", guide_name: "Talinox.S", short_name: "Talinox" },
-    { id: "hitleroth", name: "Demon King Hitleroth", guide_name: "Itleroth.H", short_name: "Itleroth" },
-    { id: "tojodeus", name: "Demon King Tojodeus", guide_name: "Ojodeus.T", short_name: "Ojodeus" },
+    { id: "aoloch", name: "Aoloch", guide_name: "Aoloch.M" },
+    { id: "talinox", name: "Talinox", guide_name: "Talinox.S" },
+    { id: "itleroth", name: "Itleroth", guide_name: "Itleroth.H" },
+    { id: "ojodeus", name: "Ojodeus", guide_name: "Ojodeus.T" },
   ],
   suit: [
-    { id: "trumpus", name: "Demon King Trumpus", guide_name: "Rumpus.T", short_name: "Rumpus" },
-    { id: "netanhyael", name: "Demon King Netanhyael", guide_name: "Etanhyael.N", short_name: "Etanhyael" },
-    { id: "putinazar", name: "Demon King Putinazar", guide_name: "Utinazar.P", short_name: "Utinazar" },
-    { id: "kimmerius", name: "Demon King Kimmerius", guide_name: "Immerius.K", short_name: "Immerius" },
+    { id: "rumpus", name: "Rumpus", guide_name: "Rumpus.T" },
+    { id: "etanhyael", name: "Etanhyael", guide_name: "Etanhyael.N" },
+    { id: "utinazar", name: "Utinazar", guide_name: "Utinazar.P" },
+    { id: "immerius", name: "Immerius", guide_name: "Immerius.K" },
   ],
 };
 
@@ -70,11 +71,10 @@ const WAVES = { kings: [50, 100, 150, 200], larry: 201 };
    Fields: power_name, power_desc, and either power_key (a bespoke Power, dispatched in
    kings.gd's power_hook / branch reads) or power_catalog_escalation (King Ability keys,
    data/king_abilities.js); ability_name, ability_desc, and either ability_key (bespoke,
-   kings.gd _bespoke_ability) or ability_catalog_key (a King Ability key).
-   enters_at_start: optional, true skips the issue-90 segment (read by WaveLogic.queue). */
+   kings.gd _bespoke_ability) or ability_catalog_key (a King Ability key). */
 const KITS = {
   // ---- LAUREL (issue 92) --------------------------------------------------
-  nebuchadnezzebub: {
+  ebuchadnezzebub: {
     power_name: "The Babylonian Exile",
     power_desc: "Pieces you Capture this Wave escape before reaching the Medic Tent.",
     power_key: "exile",
@@ -82,7 +82,7 @@ const KITS = {
     ability_desc: "Your most valuable Piece crumbles to its base form.",
     ability_key: "crumble",
   },
-  xerxius: {
+  erxius: {
     power_name: "The Countless Host",
     power_desc: "The King gets +1 Action per Turn this Wave.",
     power_key: "host",
@@ -90,15 +90,15 @@ const KITS = {
     ability_desc: "Pushes all your Pieces back 1 row.",
     ability_key: "whip",
   },
-  qinshizuzu: {
+  inshizuzu: {
     power_name: "The Great Wall",
-    power_desc: "Deploys cost Money this Wave: half the Piece's value.",
+    power_desc: "Deploys cost Money this Wave: half the Piece's current price.",
     power_key: "wall",
     ability_name: "The Terracotta Army",
     ability_desc: "Summons 3 more officers.",
     ability_key: "terracotta",
   },
-  neroth: {
+  eroth: {
     power_name: "Rome Burns",
     power_desc: "Your Money gains are halved this Wave.",
     power_key: "burns",
@@ -108,7 +108,7 @@ const KITS = {
   },
 
   // ---- HAT (issue 93) -----------------------------------------------------
-  khandrax: {
+  handrax: {
     power_name: "No Fixed Cities",
     power_desc: "You can't Merge this Wave.",
     power_key: "nomerge",
@@ -116,7 +116,7 @@ const KITS = {
     ability_desc: "Removes every Bonus from your Pieces.",
     ability_key: "strip",
   },
-  tamerzazel: {
+  amerzazel: {
     power_name: "Scorched Earth",
     power_desc: "Your Score gains are halved this Wave.",
     power_key: "scorched",
@@ -124,7 +124,7 @@ const KITS = {
     ability_desc: "Destroys your 2 least valuable Pieces.",
     ability_key: "pyramid",
   },
-  ivanilith: {
+  vanilith: {
     power_name: "The Oprichnina",
     power_desc: "You can't use Gear this Wave.",
     power_key: "noitems",
@@ -132,7 +132,7 @@ const KITS = {
     ability_desc: "A random Piece of yours switches to the King's side.",
     ability_key: "turncoat",
   },
-  napolemon: {
+  apolemon: {
     power_name: "La Grande Armée",
     power_desc: "State Police officers arriving this Wave get 1 extra Bonus.",
     power_key: "grande",
@@ -142,7 +142,7 @@ const KITS = {
   },
 
   // ---- UNIFORM (issue 93) -------------------------------------------------
-  maoloch: {
+  aoloch: {
     power_name: "Backyard Furnaces",
     power_desc: "Pieces you Deploy this Wave are downgraded to their base form.",
     power_key: "furnaces",
@@ -150,7 +150,7 @@ const KITS = {
     ability_desc: "All opposing Pieces advance 1 row toward you.",
     ability_key: "longmarch",
   },
-  stalinox: {
+  talinox: {
     power_name: "The Purge",
     power_desc: "Your Pieces can't get Bonuses this Wave.",
     power_key: "purge",
@@ -158,7 +158,7 @@ const KITS = {
     ability_desc: "Not one step back. Destroys your Pieces on your Back Line.",
     ability_key: "order227",
   },
-  hitleroth: {
+  itleroth: {
     power_name: "Total War",
     power_desc: "Each Piece you lose this Wave costs $10.",
     power_key: "totalwar",
@@ -166,7 +166,7 @@ const KITS = {
     ability_desc: "The King gets +1 Action per Turn for the rest of this Wave.",
     ability_key: "mobilise",
   },
-  tojodeus: {
+  ojodeus: {
     power_name: "Kamikaze",
     power_desc: "When you Capture: one of your Pieces adjacent to the capturer is destroyed.",
     power_key: "kamikaze",
@@ -176,14 +176,14 @@ const KITS = {
   },
 
   // ---- SUIT (ruled in slice 66 + the design session) ----------------------
-  trumpus: {
+  rumpus: {
     power_name: "Tariff",
     // "10" is Tuning.KING_TARIFF_STACK_TURNS, spelled out: test_kings.gd and
     // tools/validate-data.mjs both fail if the two disagree.
     power_desc: "Every 10 Turns, another Tariff comes into force for the rest of this Wave.",
     // ESCALATING (design 2026-09-09). Ordered by tier so the wave tightens rather than
     // opening at full strength: the six Mild Tariffs first, then the two Moderate ones.
-    // Tariff on Gold Gain second (NO-95), so it lands at turn 10. Trumpus is the only King
+    // Tariff on Gold Gain second (NO-95), so it lands at turn 10. Rumpus is the only King
     // whose Power is a catalog entry at all, so this field is his alone.
     power_catalog_escalation: ["move_cost", "inflation", "capture_cost", "pass_cost",
       "long_range_cost", "ability_cost", "deploy_cost", "fuse_cost"],
@@ -193,9 +193,8 @@ const KITS = {
     // NO-80 (user ruling 2026-09-13): he skips the issue-90 segment and is on the board
     // from turn 0 of his wave — his Tariffs charge from turn 0 and are read off his
     // piece's info panel, which needs him there. His alone.
-    enters_at_start: true,
   },
-  netanhyael: {
+  etanhyael: {
     power_name: "Iron Dome",
     power_desc: "The King can't be Captured while any of his Pieces still stands.",
     power_key: "dome",
@@ -203,7 +202,7 @@ const KITS = {
     ability_desc: "Destroys your Piece closest to the King.",
     ability_key: "strike",
   },
-  putinazar: {
+  utinazar: {
     power_name: "Annexation",
     power_desc: "At the end of your Turn: your Pieces in the Deep State's half switch sides.",
     power_key: "annex",
@@ -211,7 +210,7 @@ const KITS = {
     ability_desc: "Shuffles your Pieces' positions on the board.",
     ability_key: "disinfo",
   },
-  kimmerius: {
+  immerius: {
     power_name: "Juche",
     power_desc: "The Black Market is closed this Wave.",
     power_key: "juche",

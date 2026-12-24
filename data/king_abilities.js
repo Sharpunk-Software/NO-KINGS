@@ -4,7 +4,7 @@
    `node tools/gen-all.mjs` after editing; CI fails if the JSON is stale.
 
    The catalog issue 66 renamed from "Tariff" (2026-08-30). An entry here is a King Ability
-   that a King's kit draws on (data/kings.js). Only Trumpus draws on it: his Power
+   that a King's kit draws on (data/kings.js). Only Rumpus draws on it: his Power
    stacks the Tariffs below during his Wave (power_catalog_escalation) and his Ability is
    Diplomatic Visit (ability_catalog_key). Nothing else activates an entry — the old every-10-Waves
    schedule was deleted in NO-95.
