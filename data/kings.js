@@ -84,7 +84,7 @@ const KITS = {
   },
   erxius: {
     power_name: "The Countless Host",
-    power_desc: "The King gets +1 Action per Turn this Wave.",
+    power_desc: "The Deep State gets +1 Action per Turn this Wave.",
     power_key: "host",
     ability_name: "Whip the Hellespont",
     ability_desc: "Pushes all your Pieces back 1 row.",
@@ -110,7 +110,7 @@ const KITS = {
   // ---- HAT (issue 93) -----------------------------------------------------
   handrax: {
     power_name: "No Fixed Cities",
-    power_desc: "You can't Merge this Wave.",
+    power_desc: "You can't Merge or Fuse this Wave.",
     power_key: "nomerge",
     ability_name: "The Silent Steppe",
     ability_desc: "Removes every Bonus from your Pieces.",
@@ -163,7 +163,7 @@ const KITS = {
     power_desc: "Each Piece you lose this Wave costs $10.",
     power_key: "totalwar",
     ability_name: "Total Mobilization",
-    ability_desc: "The King gets +1 Action per Turn for the rest of this Wave.",
+    ability_desc: "The Deep State gets +1 Action per Turn for the rest of this Wave.",
     ability_key: "mobilise",
   },
   ojodeus: {
@@ -180,7 +180,7 @@ const KITS = {
     power_name: "Tariff",
     // "10" is Tuning.KING_TARIFF_STACK_TURNS, spelled out: test_kings.gd and
     // tools/validate-data.mjs both fail if the two disagree.
-    power_desc: "Every 10 Turns, another Tariff comes into force for the rest of this Wave.",
+    power_desc: "Every 10 Turns, another Tariff joins the one he starts with, for the rest of this Wave.",
     // ESCALATING (design 2026-09-09). Ordered by tier so the wave tightens rather than
     // opening at full strength: the six Mild Tariffs first, then the two Moderate ones.
     // Tariff on Gold Gain second (NO-95), so it lands at turn 10. Rumpus is the only King

@@ -47,7 +47,7 @@ const KING_ABILITIES = [
   { key: "move_cost", name: "Tariff on Move", tier: "Mild", kind: "action",
     description: "Moves: 10% of Piece value" },
   { key: "ability_cost", name: "Tariff on Gear", tier: "Mild", kind: "action",
-    description: "Gear: +60% of its price" },
+    description: "Gear: +60% of its price, then again on use" },
   { key: "capture_cost", name: "Tariff on Capture", tier: "Mild", kind: "action",
     description: "Captures: 10% of the Captured Piece's value" },
   { key: "pass_cost", name: "Tariff on Pass", tier: "Mild", kind: "action",
@@ -59,7 +59,7 @@ const KING_ABILITIES = [
   { key: "deploy_cost", name: "Tariff on Deploy", tier: "Moderate", kind: "action",
     description: "Deploys: pay 60% of the Piece's current price" },
   { key: "fuse_cost", name: "Tariff on Merge", tier: "Moderate", kind: "action",
-    description: "Merges: +60% of the Merge price" },
+    description: "Merges and Fusions: +60% of their price" },
   { key: "diplomatic_visit", name: "Diplomatic Visit", tier: "Severe", kind: "oneoff",
     description: "Destroys your most valuable Piece." },
 ];

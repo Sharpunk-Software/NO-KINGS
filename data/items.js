@@ -143,7 +143,7 @@ var PIECE_BUFFS = [
   { key: "aura", name: "Aura", tier: "Strategic", model: "timed", turns: 2,
     fires: [],
     // Max 2026-11-25 (Army rework): no longer doubles Score; adjacent allies' rides pass through pieces.
-    description: "For its next 2 Turns, your Pieces adjacent to it can slide through other Pieces." },
+    description: "For its next 2 Turns, Pieces of its side adjacent to it can slide through other Pieces." },
   { key: "smog", name: "Tear Gas", tier: "Strategic", model: "timed", turns: 2,
     fires: [],
     description: "For its next 2 Turns, it makes opposing Pieces adjacent to it Gassed: they move and Capture like a Pawn." },

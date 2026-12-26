@@ -59,7 +59,7 @@ const ARTEFACT_ART = {
   "Moon Landing Slate": "game/assets/artefacts/moon-landing-slate.png",
   "Nigerian Prince Wire Transfer": "game/assets/artefacts/nigerian-prince-wire-transfer.png",
   "Panama Papers Shredder": "game/assets/artefacts/panama-papers-shredder.png",
-  "Pre-Scratched Lottery Ticket": "game/assets/artefacts/pre-scratched-lottery-ticket.png",
+  "Pre-Scratched Ticket": "game/assets/artefacts/pre-scratched-lottery-ticket.png",
   "Super Soldier Multivitamins": "game/assets/artefacts/super-soldier-multivitamins.png",
   "Suspiciously Large Femur": "game/assets/artefacts/suspiciously-large-femur.png",
   "Tunguska Toothpicks": "game/assets/artefacts/tunguska-toothpicks.png",
