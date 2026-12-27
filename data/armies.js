@@ -39,7 +39,7 @@ const CATALOG = {
     baseline_gold: 3,
     items: ["asset_recovery", "demote", "decoy_swap", "air_strike", "sniper", "surprise_attack"], // 0.4.0 (decision 28): the Shop's Item row draws only these
     power_fires: [],
-    ability_fires: ["on_gold_zero"],
+    ability_fires: [],
     ability_targeted: true,
   },
   Cult: {
