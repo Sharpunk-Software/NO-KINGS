@@ -475,7 +475,7 @@ var ARTEFACTS = [
     summary: "The direct line between Washington and Moscow, mythologized as a red telephone on the president's desk (it was actually a teletype). When it rings, the Deep State misses a Turn." },
   { name: "Tinfoil Hat", key: "tinfoil-hat", rarity: "Rare", type: "Passive", bonus: ["Special"], status: "KEEP", implemented: true,
     effect: "Your Pieces on your Back Line can't be Captured.",
-    conspiracy: "Tin foil hat", url: "https://en.wikipedia.org/wiki/Tin_foil_hat",
+    conspiracy: "Tinfoil hat", url: "https://en.wikipedia.org/wiki/Tin_foil_hat",
     summary: "The DIY headgear supposed to block mind-reading and mind-control rays. It became the universal shorthand for conspiracism itself: the one artefact that references all the others." },
   { name: "Zero-Point Energy Drink", key: "zero-point-energy-drink", rarity: "Rare", type: "Passive", bonus: ["Action"], status: "KEEP", implemented: true,
     effect: "Your Mob Ability costs no Action.",
