@@ -56,12 +56,12 @@
 </header>
 
 <main class="doc">
-  <p class="stamp">Last updated: 24 December 2026 · Applies to the NO KINGS mobile game.</p>
+  <p class="stamp">Last updated: 31 December 2026 · Applies to the NO KINGS mobile game.</p>
 
   <div class="callout">
     <p><strong>The short version.</strong> NO KINGS has no servers and no analytics. Its ads are
-    optional rewarded ads served by Google AdMob, which collects device data to show and measure
-    them (see <a href="#ads">Rewarded ads</a>). Everything the game itself stores stays on your
+    optional rewarded ads served by Google AdMob and its partner Unity Ads, which collect device data
+    to show and measure them (see <a href="#ads">Rewarded ads</a>). Everything the game itself stores stays on your
     device unless you choose to sign in to Google Play Games (Android) or Game Center (iOS). Even
     then, your saves go to <em>your own</em> Google or Apple account storage, not to us. We never
     receive them.</p>
@@ -120,6 +120,11 @@
   That transfer is governed by Google's terms and safeguards, not by ours, because the data
   never passes through our hands.</p>
 
+  <p>Play Games also shows the game your display name. We save it on this device, alongside the
+  account link. It shows on your Riot ID card, and in the message that appears if you change
+  account. It is never sent anywhere by us; if you share your Riot ID card yourself, your name is
+  on it.</p>
+
   <h2>What happens if you sign in to Game Center (iOS)</h2>
   <p>Signing in is optional here too. The game is fully playable without it, and declining
   costs you nothing but cloud backup and the leaderboard. If you do sign in:</p>
@@ -148,9 +153,9 @@
   </table>
 
   <p>Game Center also shows the game your display name. We save it on this device, alongside
-  the account link, and use it only in the app's own account-switch prompt, the message that
-  appears if you change which Game Center account is signed in on this device, so you can
-  confirm the switch. It is never sent anywhere by us.</p>
+  the account link. It shows on your Riot ID card, and in the message that appears if you change
+  which Game Center account is signed in on this device, so you can confirm the switch. It is
+  never sent anywhere by us; if you share your Riot ID card yourself, your name is on it.</p>
 
   <p>In every case Apple is the party actually holding the data, under
   <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's own privacy policy</a>.
@@ -162,34 +167,46 @@
   That transfer is governed by Apple's terms and safeguards, not by ours, because the data
   never passes through our hands.</p>
 
-  <h2>Feedback</h2>
-  <p>The game has no feedback form. Versions before 0.4.2 had a button that opened a Google Form
+  <h2 id="feedback">Bug reports and feedback</h2>
+  <p>From version 0.7.0, Settings and the pause menu have a Report a bug button. It prepares an email to us, or a
+  message to share where no email app is set up. It holds a picture of the game's screen with anything you drew or
+  wrote on it, the game's version, your phone's model and system version, and the state of your Riot (its World, Mob,
+  Tier, Wave and Turn). Nothing is sent until you send that email yourself. We then receive it with your
+  email address, use it only to fix the game and answer you, and keep it in our mailbox until the bug is dealt with
+  or you ask us to delete it. The mailbox is run by Google (Gmail).</p>
+  <p>Versions before 0.4.2 had a button that opened a Google Form
   in your web browser, and Sharpunk reads the responses sent that way. To have a
-  response deleted, write to <a href="mailto:sharpunk.soft@gmail.com">sharpunk.soft@gmail.com</a>.</p>
+  report or a response deleted, write to <a href="mailto:sharpunk.soft@gmail.com">sharpunk.soft@gmail.com</a>.</p>
 
-  <h2 id="purchases">Remove Ads purchase</h2>
-  <p>The game offers one optional purchase, Remove Ads. Google Play or the App Store handles the
+  <h2 id="purchases">Purchases</h2>
+  <p>The game offers optional purchases: Remove Ads and, from version 0.7.0, colour sets for the Pieces. Google Play or the App Store handles the
   payment under its own terms and privacy policy. The game asks the store for the price and
-  whether your account owns the purchase, and remembers the answer on your device. Sharpunk
+  whether your account owns each purchase, and remembers the answer on your device. Sharpunk
   never receives your payment details.</p>
 
-  <h2 id="ads">Rewarded ads (Google AdMob)</h2>
-  <p>The game offers optional rewarded ads: the Black Market's Ad Box and the one “Watch an Ad”
-  retry after your first loss in a run. An ad plays only when you tap one of them. They are
+  <h2 id="ads">Rewarded ads (Google AdMob and Unity Ads)</h2>
+  <p>The game offers optional rewarded ads: the Black Market's Ad Box, the one “Watch an Ad”
+  retry after your first loss in a run and, before a run, “Watch Ad to try” on something you have not unlocked. An ad
+  plays only when you tap one of them. They are
   served by Google AdMob (Google Ireland Limited for players in the EEA, UK and Switzerland, Google
   LLC elsewhere).</p>
   <p>To deliver ads, measure them and prevent fraud, the Google Mobile Ads SDK in the game collects
   and shares with Google: your IP address (which gives an approximate location), your device's
   advertising identifier (the Android advertising ID, or Apple's IDFA only if you allow tracking),
   the app-set ID, ad interactions, and diagnostic and crash data about the ads. Sharpunk never
-  receives any of it. Google describes this at
+  receives any of it. The SDK starts when the game opens, once you have answered the consent message where
+  one is required, and loads ads in advance, so this happens even if you never watch one. If you own Remove Ads, it does not start. Google describes this at
   <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How
   Google uses information from sites or apps that use our services</a>, under
   <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's privacy policy</a>.</p>
+  <p>From version 0.7.0, some of these ads come from Unity Ads (Unity Technologies), through AdMob. The Unity Ads SDK in
+  the game then collects and shares with Unity: your IP address, your device's advertising identifier (under the same
+  conditions as above), device information, ad interactions and diagnostic data. Unity explains it in
+  <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">its privacy policy</a>.</p>
   <h3>Your choices</h3>
   <ul>
     <li><strong>Consent (EEA, UK, Switzerland):</strong> Google's consent message asks you at launch
-      whether ads may be personalised. To change your answer later, open <strong>Settings &gt;
+      whether ads may be personalised, by Google and by its partners, Unity among them. To change your answer later, open <strong>Settings &gt;
       Privacy choices</strong> in the game.</li>
     <li><strong>Tracking (iOS):</strong> the game may ask whether it can track you across other
       companies' apps. Answering no changes nothing in the game; ads are then not personalised
@@ -198,7 +215,7 @@
       (Settings &gt; Privacy &gt; Ads, or Google &gt; Ads).</li>
     <li>Not watching ads at all is always possible: nothing in the game requires one.</li>
   </ul>
-  <p>Google may process this data outside the European Union, under Google's own safeguards.</p>
+  <p>Google and Unity may process this data outside the European Union, under their own safeguards.</p>
 
   <h2>Update check</h2>
   <p>At launch the game downloads one small public file, <code>nokings.sharpunk.com/version.json</code>,
@@ -209,7 +226,7 @@
   <ul>
     <li>No analytics or telemetry SDK of any kind.</li>
     <li>No crash-reporting service.</li>
-    <li>No social or attribution SDKs, and no advertising SDK other than Google AdMob for the rewarded ads above.</li>
+    <li>No social or attribution SDKs, and no advertising SDK other than Google AdMob and Unity Ads for the rewarded ads above.</li>
     <li>No sale or sharing of personal data: there is none to sell.</li>
   </ul>
 
@@ -232,7 +249,7 @@
 
   <h2>Your rights</h2>
   <p>Under the GDPR you have the right to access, correct, erase and port your personal data,
-  and to object to or restrict its processing. Apart from feedback responses, Sharpunk holds none
+  and to object to or restrict its processing. Apart from bug reports and feedback responses, Sharpunk holds none
   of your data for this game, so requests about saves, scores or your player profile are answered by Google or
   Apple, and the routes above are the fastest way to act on them. For anything concerning
   Sharpunk specifically, write to <a href="mailto:sharpunk.soft@gmail.com">sharpunk.soft@gmail.com</a>.</p>
@@ -242,12 +259,13 @@
   <h2>Children</h2>
   <p>NO KINGS is intended for players aged 13 and over, and is declared to Google Play with the
   target age groups 13–15, 16–17 and 18 and over. It is not directed at children and does not
-  knowingly collect data from them; in practice Sharpunk collects nothing from anyone, because
-  nothing reaches us at all. The rewarded ads are not configured as directed at children.</p>
+  knowingly collect data from them; in practice nothing reaches Sharpunk from anyone, except an
+  email a player chooses to send us. The rewarded ads are not configured as directed at children.</p>
   <p>In France the age of valid consent for online services is 15. A player under that age
   should have a parent or guardian read this policy before signing in to Google Play Games or
-  Game Center. Declining to sign in costs nothing but cloud saves and leaderboards, and stops
-  any data leaving the device.</p>
+  Game Center. Declining to sign in costs nothing but cloud saves and leaderboards, and keeps
+  your saves and scores on the device. The rewarded ads work the same either way (see
+  <a href="#ads">Rewarded ads</a>).</p>
 
   <h2>Changes</h2>
   <p>If the game gains a feature that changes any of the above (a different platform's cloud
