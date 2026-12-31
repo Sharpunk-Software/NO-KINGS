@@ -111,7 +111,7 @@ var PIECE_BUFFS = [
     description: "This Piece's next move or Capture costs no Action, even if it already moved this Turn." },
   { key: "taunt", name: "Taunt", tier: "Tactical", model: "dormant",
     fires: [],
-    description: "Forces opposing Pieces to Capture this one first, if they can." },
+    description: "The other side must Capture this Piece first, if it can." },
   { key: "stun", name: "Stun", tier: "Tactical", model: "dormant",
     fires: [],
     description: "The Piece that Captures this one is Stunned for its next 2 Turns." },

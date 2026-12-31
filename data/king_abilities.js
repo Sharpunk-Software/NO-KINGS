@@ -51,7 +51,7 @@ const KING_ABILITIES = [
   { key: "capture_cost", name: "Tariff on Capture", tier: "Mild", kind: "action",
     description: "Captures: 10% of the Captured Piece's value" },
   { key: "pass_cost", name: "Tariff on Pass", tier: "Mild", kind: "action",
-    description: "Pass: pay $10" },
+    description: "Pass: pay 10$" },
   { key: "long_range_cost", name: "Tariff on Long-Range", tier: "Mild", kind: "action",
     description: "Sliding moves: 3% of Piece value per tile" },
   { key: "inflation", name: "Tariff on Money Gain", tier: "Mild", kind: "persistent",
